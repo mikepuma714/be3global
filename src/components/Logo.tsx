@@ -14,7 +14,7 @@ export function Logo({ className = "" }: LogoProps) {
   return (
     <span className={`relative inline-flex items-center ${className}`}>
       <SmartImage
-        src="/images/logo.png"
+        src="/images/be3global.png"
         alt="BE3 Global"
         className="h-9 w-auto object-contain"
         fallback={
