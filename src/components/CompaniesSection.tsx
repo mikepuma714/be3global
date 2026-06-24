@@ -15,12 +15,12 @@ export function CompaniesSection() {
           transition={{ duration: 0.7 }}
           className="mb-16 max-w-3xl"
         >
-          <span className="mb-4 inline-block text-sm font-semibold uppercase tracking-[0.25em] text-gold">
+          <span className="mb-4 inline-block text-sm font-semibold uppercase tracking-[0.25em] text-lime">
             Our Companies
           </span>
           <h2 className="font-display text-3xl font-bold leading-tight text-white sm:text-5xl">
             One family. Four brands building{" "}
-            <span className="gold-text">what&apos;s next.</span>
+            <span className="lime-text">what&apos;s next.</span>
           </h2>
           <p className="mt-5 max-w-2xl text-base leading-relaxed text-stone-400">
             BE3 Global brings together a top-ranked real estate brokerage and a

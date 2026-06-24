@@ -44,12 +44,12 @@ export function CustomCursor() {
     <>
       <motion.div
         aria-hidden
-        className="pointer-events-none fixed left-0 top-0 z-[9999] h-2 w-2 rounded-full bg-gold mix-blend-difference"
+        className="pointer-events-none fixed left-0 top-0 z-[9999] h-2 w-2 rounded-full bg-lime mix-blend-difference"
         style={{ x: springX, y: springY, translateX: "-50%", translateY: "-50%" }}
       />
       <motion.div
         aria-hidden
-        className="pointer-events-none fixed left-0 top-0 z-[9998] rounded-full border border-gold/60 mix-blend-difference"
+        className="pointer-events-none fixed left-0 top-0 z-[9998] rounded-full border border-lime/60 mix-blend-difference"
         style={{ x: springX, y: springY, translateX: "-50%", translateY: "-50%" }}
         animate={{
           width: hovering ? 56 : 28,

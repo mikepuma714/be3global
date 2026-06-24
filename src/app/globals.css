@@ -45,7 +45,7 @@ html.lenis body {
 }
 
 ::selection {
-  background: rgba(201, 168, 76, 0.3);
+  background: rgba(163, 230, 53, 0.25);
   color: #fff;
 }
 
@@ -63,7 +63,7 @@ html.lenis body {
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: #C9A84C;
+  background: #A3E635;
 }
 
 @layer utilities {
@@ -73,6 +73,13 @@ html.lenis body {
 
   .gold-text {
     background: linear-gradient(120deg, #E7C871 0%, #C9A84C 40%, #8A7434 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+
+  .lime-text {
+    background: linear-gradient(120deg, #d9f99d 0%, #a3e635 40%, #65a30d 100%);
     -webkit-background-clip: text;
     background-clip: text;
     color: transparent;
@@ -100,6 +107,10 @@ html.lenis body {
 
   .glow-gold {
     box-shadow: 0 0 40px -8px rgba(201, 168, 76, 0.35);
+  }
+
+  .glow-lime {
+    box-shadow: 0 0 40px -8px rgba(163, 230, 53, 0.35);
   }
 
   .glow-teal {

@@ -11,7 +11,7 @@ interface Particle {
   hue: "gold" | "teal";
 }
 
-const GOLD = "201, 168, 76";
+const GOLD = "163, 230, 53";
 const TEAL = "0, 212, 255";
 
 /**
@@ -81,7 +81,7 @@ export function ParticleBackground() {
             ctx.beginPath();
             ctx.moveTo(a.x, a.y);
             ctx.lineTo(b.x, b.y);
-            ctx.strokeStyle = `rgba(201, 168, 76, ${opacity})`;
+            ctx.strokeStyle = `rgba(163, 230, 53, ${opacity})`;
             ctx.lineWidth = 0.6;
             ctx.stroke();
           }

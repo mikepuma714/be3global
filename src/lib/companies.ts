@@ -1,4 +1,4 @@
-export type Accent = "gold" | "teal";
+export type Accent = "gold" | "lime" | "teal";
 
 export interface Company {
   id: string;
@@ -73,7 +73,7 @@ export const companies: Company[] = [
     href: "#be3-labs",
     external: false,
     logo: "/images/be3labs.png",
-    accent: "gold",
+    accent: "lime",
     stats: [
       { value: "Apps", label: "& Tools" },
       { value: "AI", label: "Consulting" },

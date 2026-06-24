@@ -44,14 +44,14 @@ export function Navbar() {
               className="group relative text-sm font-medium text-stone-300 transition-colors hover:text-white"
             >
               {link.label}
-              <span className="absolute -bottom-1 left-0 h-px w-0 bg-gold transition-all duration-300 group-hover:w-full" />
+              <span className="absolute -bottom-1 left-0 h-px w-0 bg-lime transition-all duration-300 group-hover:w-full" />
             </a>
           ))}
         </div>
 
         <a
           href="#contact"
-          className="rounded-full border border-gold/40 bg-gold/10 px-5 py-2 text-sm font-semibold text-gold transition-all duration-300 hover:bg-gold hover:text-ink"
+          className="rounded-full border border-lime/40 bg-lime/10 px-5 py-2 text-sm font-semibold text-lime transition-all duration-300 hover:bg-lime hover:text-ink"
         >
           Connect
         </a>

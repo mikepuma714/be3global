@@ -34,7 +34,7 @@ export function HeroSection() {
       <motion.div
         aria-hidden
         style={{ y: yGlowA }}
-        className="pointer-events-none absolute -left-40 top-20 h-[28rem] w-[28rem] rounded-full bg-gold/20 blur-[120px]"
+        className="pointer-events-none absolute -left-40 top-20 h-[28rem] w-[28rem] rounded-full bg-lime/20 blur-[120px]"
       />
       <motion.div
         aria-hidden
@@ -55,7 +55,7 @@ export function HeroSection() {
           transition={{ duration: 0.6 }}
           className="mb-6 inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/5 px-4 py-1.5 text-xs font-medium uppercase tracking-[0.2em] text-stone-300"
         >
-          <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-gold" />
+          <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-lime" />
           The BE3 Global Holding Company
         </motion.span>
 
@@ -67,7 +67,7 @@ export function HeroSection() {
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.15 + i * 0.08, duration: 0.6, ease: "easeOut" }}
               className={`mr-3 inline-block ${
-                word === "future." ? "gold-text" : ""
+                word === "future." ? "lime-text" : ""
               }`}
             >
               {word}
@@ -94,7 +94,7 @@ export function HeroSection() {
         >
           <a
             href="#companies"
-            className="group relative w-full overflow-hidden rounded-full bg-gold px-8 py-3.5 text-sm font-semibold text-ink transition-transform hover:scale-[1.03] sm:w-auto"
+            className="group relative w-full overflow-hidden rounded-full bg-lime px-8 py-3.5 text-sm font-semibold text-ink transition-transform hover:scale-[1.03] sm:w-auto"
           >
             Explore Our Companies
           </a>
@@ -117,7 +117,7 @@ export function HeroSection() {
         className="absolute bottom-8 left-1/2 z-10 -translate-x-1/2"
       >
         <span className="flex h-10 w-6 items-start justify-center rounded-full border border-white/20 p-1.5">
-          <span className="h-2 w-1 animate-pulse-down rounded-full bg-gold" />
+          <span className="h-2 w-1 animate-pulse-down rounded-full bg-lime" />
         </span>
       </motion.a>
     </section>

@@ -15,12 +15,23 @@ export function CompanyCard({ company, index }: CompanyCardProps) {
   const [transform, setTransform] = useState("");
   const [spotlight, setSpotlight] = useState({ x: 50, y: 50, active: false });
 
-  const accentText = company.accent === "gold" ? "gold-text" : "teal-text";
+  const accentText =
+    company.accent === "gold"
+      ? "gold-text"
+      : company.accent === "lime"
+      ? "lime-text"
+      : "teal-text";
   const accentBorder =
-    company.accent === "gold" ? "hover:border-gold/50" : "hover:border-teal/50";
+    company.accent === "gold"
+      ? "hover:border-gold/50"
+      : company.accent === "lime"
+      ? "hover:border-lime/50"
+      : "hover:border-teal/50";
   const accentGlow =
     company.accent === "gold"
       ? "rgba(201, 168, 76, 0.15)"
+      : company.accent === "lime"
+      ? "rgba(163, 230, 53, 0.15)"
       : "rgba(0, 212, 255, 0.15)";
 
   const handleMove = (e: React.MouseEvent<HTMLDivElement>) => {
@@ -93,7 +104,11 @@ export function CompanyCard({ company, index }: CompanyCardProps) {
             <div key={stat.label}>
               <div
                 className={`font-display text-lg font-bold ${
-                  company.accent === "gold" ? "text-gold" : "text-teal"
+                  company.accent === "gold"
+                    ? "text-gold"
+                    : company.accent === "lime"
+                    ? "text-lime"
+                    : "text-teal"
                 }`}
               >
                 {stat.value}

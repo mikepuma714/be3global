@@ -18,6 +18,11 @@ const config: Config = {
           bright: "#E7C871",
           dim: "#8A7434",
         },
+        lime: {
+          DEFAULT: "#A3E635",
+          bright: "#D9F99D",
+          dim: "#65A30D",
+        },
         teal: {
           DEFAULT: "#00D4FF",
           dim: "#0892b0",
