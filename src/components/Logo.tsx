@@ -16,9 +16,9 @@ export function Logo({ className = "" }: LogoProps) {
       <SmartImage
         src="/images/be3global.png"
         alt="BE3 Global"
-        className="h-9 w-auto object-contain"
+        className="h-[60px] w-auto object-contain"
         fallback={
-          <span className="inline-flex items-baseline font-display text-xl font-bold tracking-tight">
+          <span className="inline-flex items-baseline font-display text-3xl font-bold tracking-tight">
             <span className="text-stone-50">BE</span>
             <span className="gold-text">3</span>
             <span className="ml-1.5 font-medium text-stone-400">Global</span>

@@ -40,7 +40,7 @@ export const companies: Company[] = [
       "The complete AI operating system for agents and brokers. We white-label our platform for the world's top agents and brokers, powering thousands of professionals across the US and South America.",
     href: "https://getempowerai.com",
     external: true,
-    logo: "/images/empowerwhite.png",
+    logo: "/images/empowerlongwhite.png",
     accent: "teal",
     stats: [
       { value: "1000s", label: "Agents & Brokers" },
@@ -56,7 +56,7 @@ export const companies: Company[] = [
       "The world's first AI chatbot inside your listing. Buyers and tours get instant, real-time answers, comparisons, and support 24/7 — and every conversation becomes a lead.",
     href: "https://getpropchat.com",
     external: true,
-    logo: "/images/propchat.png",
+    logo: "/images/propchatwhite.png",
     accent: "teal",
     stats: [
       { value: "24/7", label: "Showing Support" },
@@ -72,7 +72,7 @@ export const companies: Company[] = [
       "Our consulting and build studio. From apps to AI operational consulting, we design and build AI tools, websites, and more for small businesses of any industry — at a price that actually works.",
     href: "#be3-labs",
     external: false,
-    logo: "/images/be3labs.png",
+    logo: "/images/be3labsnew.png",
     accent: "lime",
     stats: [
       { value: "Apps", label: "& Tools" },

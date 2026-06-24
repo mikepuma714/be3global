@@ -73,20 +73,20 @@ export function CompanyCard({ company, index }: CompanyCardProps) {
       />
 
       <div className="relative z-10 flex h-full flex-col">
-        <div className="relative mb-6 flex h-12 items-center">
+        <div className="relative mb-6 flex h-20 items-center">
           {company.logo ? (
             <SmartImage
               src={company.logo}
               alt={company.name}
-              className="h-10 w-auto object-contain"
+              className="h-16 w-auto max-w-[220px] object-contain"
               fallback={
-                <h3 className={`font-display text-2xl font-bold ${accentText}`}>
+                <h3 className={`font-display text-3xl font-bold ${accentText}`}>
                   {company.name}
                 </h3>
               }
             />
           ) : (
-            <h3 className={`font-display text-2xl font-bold ${accentText}`}>
+            <h3 className={`font-display text-3xl font-bold ${accentText}`}>
               {company.name}
             </h3>
           )}
