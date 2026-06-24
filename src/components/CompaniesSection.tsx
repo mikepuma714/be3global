@@ -24,7 +24,7 @@ export function CompaniesSection() {
           </h2>
           <p className="mt-5 max-w-2xl text-base leading-relaxed text-stone-400">
             BE3 Global brings together a top-ranked real estate brokerage and a
-            suite of AI companies — each pushing its industry forward. Explore
+            suite of AI companies, each pushing its industry forward. Explore
             the brands below to connect with the right team.
           </p>
         </motion.div>

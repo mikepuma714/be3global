@@ -3,6 +3,7 @@
 import { motion } from "framer-motion";
 import { companies } from "@/lib/companies";
 import { Logo } from "./Logo";
+import { ContactForm } from "./ContactForm";
 
 export function Footer() {
   const year = new Date().getFullYear();
@@ -20,23 +21,20 @@ export function Footer() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.7 }}
-          className="mb-14 max-w-2xl"
+          className="mb-14"
         >
           <h2 className="font-display text-3xl font-bold leading-tight text-white sm:text-4xl">
             Let&apos;s build something{" "}
             <span className="lime-text">legendary.</span>
           </h2>
-          <p className="mt-4 text-base text-stone-400">
-            Whether you&apos;re an agent, a broker, or a business owner — there&apos;s
-            a BE3 company built for you. Reach out and we&apos;ll point you to the
-            right team.
+          <p className="mt-4 max-w-xl text-base text-stone-400">
+            Whether you&apos;re an agent, a broker, or a business owner, there&apos;s
+            a BE3 company built for you. Fill out the form and we&apos;ll connect
+            you with the right team.
           </p>
-          <a
-            href="mailto:hello@be3global.com"
-            className="mt-6 inline-flex items-center gap-2 rounded-full border border-lime/40 bg-lime/10 px-7 py-3.5 text-sm font-semibold text-lime transition-all hover:bg-lime hover:text-ink"
-          >
-            hello@be3global.com
-          </a>
+          <div className="mt-8">
+            <ContactForm />
+          </div>
         </motion.div>
 
         <div className="grid grid-cols-2 gap-8 border-t border-white/5 pt-12 sm:grid-cols-4">

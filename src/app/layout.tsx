@@ -17,9 +17,9 @@ const display = Space_Grotesk({
 });
 
 export const metadata: Metadata = {
-  title: "BE3 Global — A Family of Companies Building the Future of Real Estate & AI",
+  title: "BE3 Global: A Family of Companies Building the Future of Real Estate & AI",
   description:
-    "BE3 Global is the holding company behind Century 21 BE3, Empower AI, PropChat, and BE3 Labs — building the future of real estate and artificial intelligence.",
+    "BE3 Global is the holding company behind Century 21 BE3, Empower AI, PropChat, and BE3 Labs, building the future of real estate and artificial intelligence.",
   keywords: [
     "BE3 Global",
     "Century 21 BE3",

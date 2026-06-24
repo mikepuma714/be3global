@@ -8,7 +8,7 @@ const features = [
   {
     title: "AI Tool Development",
     description:
-      "Custom AI tools built around how your business actually runs — from chat assistants and automations to bespoke internal apps that save real hours.",
+      "Custom AI tools built around how your business actually runs. From chat assistants and automations to bespoke internal apps that save real hours.",
     icon: "◆",
   },
   {
@@ -20,7 +20,7 @@ const features = [
   {
     title: "AI Operations Consulting",
     description:
-      "We map your operations and embed AI where it counts — cutting busywork, speeding up decisions, and giving small teams enterprise-grade leverage.",
+      "We map your operations and embed AI where it counts, cutting busywork, speeding up decisions, and giving small teams enterprise-grade leverage.",
     icon: "⬡",
   },
 ];
@@ -64,8 +64,8 @@ export function BE3LabsSection() {
           </h2>
           <p className="mt-6 max-w-2xl text-base leading-relaxed text-stone-400">
             BE3 Labs is our consulting and build studio. We design and ship AI
-            tools, websites, and apps for small businesses of any industry — from
-            full applications to AI operational consulting. The same technology
+            tools, websites, and apps for small businesses of any industry. From
+            full applications to AI operational consulting, the same technology
             powering our own companies, made radically affordable for owners who
             want to build AI into their business.
           </p>

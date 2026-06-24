@@ -82,7 +82,7 @@ export function HeroSection() {
           className="mx-auto mt-8 max-w-2xl text-balance text-base leading-relaxed text-stone-400 sm:text-lg"
         >
           BE3 Global is the parent company behind a portfolio of brands
-          redefining real estate and artificial intelligence — from a top-ranked
+          redefining real estate and artificial intelligence, from a top-ranked
           brokerage to the AI tools powering agents around the world.
         </motion.p>
 

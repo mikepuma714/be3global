@@ -8,7 +8,7 @@ const pillars = [
     be: "BE",
     word: "Empowered",
     description:
-      "Every company we build puts the tools, technology, and leverage you need directly in your hands — so you can work at a level that was never accessible before.",
+      "Every company we build puts the tools, technology, and leverage you need directly in your hands, enabling you to operate at a level that was never accessible before.",
   },
   {
     number: "02",
